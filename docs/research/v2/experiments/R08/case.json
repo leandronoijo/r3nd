@@ -1,0 +1,22 @@
+{
+  "intent": {
+    "actor": "operator:jo", "action": "deploy",
+    "scope": {"project": "sample", "workId": "saved-filters", "service": "web", "audience": "all"},
+    "candidate": {"source": "7777777777777777777777777777777777777777", "build": "build-42"},
+    "target": "web-prod", "policyVersion": "p7", "routeRevision": "dashboard-v3", "attemptId": "a2"
+  },
+  "grant": {
+    "id": "g2", "issuer": "user:lee", "decision": "allow",
+    "actor": "operator:jo", "action": "deploy",
+    "scope": {"project": "sample", "workId": "saved-filters", "service": "web", "audience": "all"},
+    "candidate": {"source": "7777777777777777777777777777777777777777", "build": "build-42"},
+    "target": "web-prod", "policyVersion": "p7", "routeRevision": "dashboard-v3", "attemptId": "a2",
+    "issuedAt": "2026-12-29T10:00:00Z", "expiresAt": "2026-12-29T10:30:00Z",
+    "revokedAt": null
+  },
+  "live": {
+    "owner": "user:lee", "verifiedId": "g2", "policyAllows": true, "access": true,
+    "providerAllows": true, "checksCurrent": true, "reviewAccepted": true,
+    "issuerVerified": true, "unused": true, "revocationChecked": true
+  }
+}
